@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Мій навчальний сайт для вивчення HTML, CSS та JavaScript">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мій навчальний сайт</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <h1>Мій навчальний сайт</h1>
+  </header>
+
+  <nav aria-label="Меню сторінки">
+    <ul class="site-menu">
+      <li><a href="#about">Про сайт</a></li>
+      <li><a href="#learning">Навчальні розділи</a></li>
+      <li><a href="#study-plan">План навчання</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about" class="site-section">
+      <h2>Про сайт</h2>
+      <p>Цей сайт створено для виконання лабораторних робіт із дисципліни «Веб-дизайн». На його основі я крок за кроком вивчаю, як будуються звичайні вебсторінки.</p>
+      <p>Під час роботи використовуються три основні технології: HTML задає структуру сторінки, CSS відповідає за її зовнішній вигляд, а JavaScript додає інтерактивність.</p>
+    </section>
+
+    <section id="learning" class="site-section">
+      <h2>Навчальні розділи</h2>
+
+      <div class="technology-grid">
+        <article class="technology-card">
+          <h3>HTML</h3>
+          <p>Мова розмітки, за допомогою якої створюють основу сторінки: заголовки, абзаци, списки, посилання, таблиці, форми та зображення.</p>
+        </article>
+
+        <article class="technology-card">
+          <h3>CSS</h3>
+          <p>Таблиці стилів, які задають кольори, шрифти, відступи, рамки та розміщення елементів на екранах різної ширини.</p>
+        </article>
+
+        <article class="technology-card">
+          <h3>JavaScript</h3>
+          <p>Мова сценаріїв для браузера, що дозволяє обробляти дії користувача, перевіряти дані форми та динамічно змінювати вміст сторінки.</p>
+        </article>
+      </div>
+
+      <h3>Елементи вебсторінки</h3>
+      <ul>
+        <li>Заголовки та текстові абзаци</li>
+        <li>Меню та посилання</li>
+        <li>Зображення з підписами</li>
+        <li>Таблиці з даними</li>
+        <li>Форми зворотного зв'язку</li>
+      </ul>
+
+      <h3>Етапи створення сторінки</h3>
+      <ol>
+        <li>Структура</li>
+        <li>Оформлення</li>
+        <li>Інтерактивність</li>
+      </ol>
+    </section>
+
+    <section id="study-plan" class="site-section">
+      <h2>План навчання</h2>
+
+      <div class="table-scroll" role="region" aria-label="Таблиця плану навчання" tabindex="0">
+        <table>
+          <caption>Навчальні теми курсу</caption>
+          <thead>
+            <tr>
+              <th scope="col">№</th>
+              <th scope="col">Тема</th>
+              <th scope="col">Технологія</th>
+              <th scope="col">Кількість годин</th>
+              <th scope="col">Стан вивчення</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Структура сторінки</td>
+              <td>HTML</td>
+              <td>2</td>
+              <td>Вивчено</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Таблиці та форми</td>
+              <td>HTML</td>
+              <td>3</td>
+              <td>Заплановано</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Селектори</td>
+              <td>CSS</td>
+              <td>2</td>
+              <td>Вивчено</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Компонування</td>
+              <td>CSS</td>
+              <td>4</td>
+              <td>Заплановано</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Функції</td>
+              <td>JavaScript</td>
+              <td>3</td>
+              <td>Вивчено</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>DOM і події</td>
+              <td>JavaScript</td>
+              <td>4</td>
+              <td>Заплановано</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="3">Разом</th>
+              <td>18</td>
+              <td>год.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="topic-tools">
+        <h3>Поточна добірка тем</h3>
+        <label for="topic-search">Пошук за назвою</label>
+        <input id="topic-search" type="search">
+        <label for="topic-mode">Умова відбору</label>
+        <select id="topic-mode">
+          <option value="all">Усі теми</option>
+          <option value="a">А — Технологія: CSS; год. &lt;= 4</option>
+          <option value="b">Б — Технологія: HTML; год. &lt;= 2</option>
+        </select>
+        <button id="view-reset" type="button">Скинути</button>
+        <button id="help-toggle" type="button" aria-controls="plan-help" aria-expanded="false">Показати пояснення</button>
+        <p id="plan-help" hidden>Пошук перевіряє назву. Обрана умова та пошук діють одночасно. Скидання показує всі теми.</p>
+        <p id="hours-result" class="result"></p>
+        <p id="query-result" class="result"></p>
+        <p id="topics-result" class="result" aria-live="polite"></p>
+        <ol id="topics-view"></ol>
+      </div>
+    </section>
+
+    <section id="gallery" class="site-section">
+      <h2>Галерея</h2>
+
+      <div class="gallery-grid">
+        <figure>
+          <img src="images/page-wireframe.jpg" alt="Об'ємна схема структури вебсторінки з шапкою, меню та картками" width="350">
+          <figcaption>Структура вебсторінки на HTML</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/style-tools.jpg" alt="Інструменти вебдизайну: кольорова палітра, макет картки та лінійка" width="350">
+          <figcaption>Оформлення та палітра кольорів у CSS</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/interactive-ui.jpg" alt="Інтерактивний інтерфейс із перемикачами, лупою та графіком" width="350">
+          <figcaption>Інтерактивні елементи на JavaScript</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contacts" class="site-section">
+      <h2>Контакти</h2>
+      <p>Сайт університету: <a href="https://ztu.edu.ua/">Житомирська політехніка</a></p>
+      <p>Електронна пошта: <a href="mailto:ztr241_ldv@student.ztu.edu.ua">Навчальна пошта</a></p>
+
+      <form id="contact-form" action="index.html" method="get">
+        <p>
+          <label for="user-name">Ім'я</label>
+          <input id="user-name" name="name" type="text" required minlength="2" maxlength="60" placeholder="Введіть ваше ім'я">
+        </p>
+
+        <p>
+          <label for="user-email">Email</label>
+          <input id="user-email" name="email" type="email" required placeholder="name@example.com">
+        </p>
+
+        <p>
+          <label for="topic">Тема</label>
+          <select id="topic" name="topic" required>
+            <option value="">Оберіть тему</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Рівень підготовки</legend>
+          <label for="level-beginner"><input id="level-beginner" type="radio" name="level" value="beginner" required> Початковий</label>
+          <label for="level-basic"><input id="level-basic" type="radio" name="level" value="basic"> Базовий</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Що хочу вивчити</legend>
+          <label for="tech-html"><input id="tech-html" type="checkbox" name="tech" value="HTML"> HTML</label>
+          <label for="tech-css"><input id="tech-css" type="checkbox" name="tech" value="CSS"> CSS</label>
+          <label for="tech-js"><input id="tech-js" type="checkbox" name="tech" value="JavaScript"> JavaScript</label>
+        </fieldset>
+
+        <p>
+          <label for="message">Повідомлення</label>
+          <textarea id="message" name="message" rows="4" required minlength="10" maxlength="500" placeholder="Напишіть текст повідомлення"></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Надіслати</button>
+          <button type="reset">Очистити</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="#top">На початок</a></p>
+    <p>Виконав: Лаврентьєв Д. В., група ЗТР-24-1</p>
+  </footer>
+</body>
+</html>
